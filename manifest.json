@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn AdBlocker",
+  "description": "Blocks promoted posts on LinkedIn.",
+  "version": "1.0.0",
+  "author": "Utkarsh",
+
+  "action": {
+    "default_title": "LinkedIn AdBlocker"
+  },
+
+  "permissions": [
+    "tabs",
+    "scripting",
+    "webNavigation"
+  ],
+
+  "host_permissions": [
+    "https://www.linkedin.com/"
+  ],
+
+  "background": {
+    "service_worker": "extension.js"
+  }
+}
